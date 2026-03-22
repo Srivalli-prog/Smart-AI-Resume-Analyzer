@@ -1,0 +1,50 @@
+Rahul Sharma
+Email: rahul.sharma@email.com
+Phone: 9876543210
+LinkedIn: linkedin.com/in/rahulsharma
+
+SUMMARY
+Passionate Software Engineer with 3+ years of experience in Java development, 
+building scalable web applications using Spring Boot and microservices architecture.
+
+EXPERIENCE
+
+Software Developer | TechCorp Solutions | 2022 - Present
+- Developed RESTful APIs using Java Spring Boot for e-commerce platform
+- Implemented microservices architecture serving 500+ daily users
+- Collaborated with cross-functional teams using Agile methodology
+- Improved application performance by 35% through code optimization
+
+Junior Developer | WebTech Solutions | 2020 - 2022
+- Built web applications using Java, Python, and JavaScript
+- Designed and managed MySQL databases for client projects
+- Created automated test suites using JUnit and Selenium
+- Worked with Git version control and CI/CD pipelines
+
+EDUCATION
+
+Bachelor of Technology (B.Tech) in Computer Science
+ABC University | 2016 - 2020 | GPA: 8.5/10
+
+SKILLS
+
+Programming Languages: Java, Python, SQL, JavaScript
+Frameworks: Spring Boot, Hibernate, Django
+Databases: MySQL, PostgreSQL, MongoDB  
+Tools: Git, Docker, Jenkins, Jira
+Methodologies: Agile, Scrum, OOP, Design Patterns
+Web: HTML, CSS, REST API
+
+PROJECTS
+
+1. E-Commerce Platform (Java, Spring Boot, MySQL)
+   - Developed a full-stack e-commerce application with payment integration
+   - Implemented JWT authentication and role-based access control
+
+2. Student Management System (Python, Django, SQLite)
+   - Built a CRUD application for managing student records
+   - Designed responsive UI with Bootstrap
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner
+- Oracle Certified Java Programmer

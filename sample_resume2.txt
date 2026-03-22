@@ -1,0 +1,32 @@
+Priya Singh
+Email: priya.singh@email.com
+Phone: 8765432109
+
+SUMMARY
+Recent Computer Science graduate seeking entry-level software development position.
+Passionate about Python programming and data analysis.
+
+EDUCATION
+
+Bachelor of Computer Applications (BCA)  
+XYZ University | 2020 - 2023
+
+SKILLS
+
+Python, SQL, HTML, CSS, JavaScript
+Pandas, NumPy, Data Analysis
+Git, Linux
+
+PROJECTS
+
+1. Weather Dashboard (Python, Flask, API)
+   - Created a web app displaying real-time weather data
+
+2. Portfolio Website (HTML, CSS, JavaScript)
+   - Designed personal portfolio with responsive layout
+
+EXPERIENCE
+
+Intern | DataTech Inc | 2023
+- Analyzed datasets using Python and Pandas
+- Created data visualizations using Matplotlib

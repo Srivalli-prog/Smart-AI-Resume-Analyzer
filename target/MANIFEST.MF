@@ -1,0 +1,3 @@
+Main-Class: com.resumeanalyzer.Main
+Manifest-Version: 1.0
+
